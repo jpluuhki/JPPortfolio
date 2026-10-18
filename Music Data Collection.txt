@@ -1,0 +1,4 @@
+Num	       Song	        Artist	        Genre	      Subgenre       Time of Day	       BPM	        Release Year	    Number of Features		    Explicit										
+1	Davey Boy Smith	    Westside Gunn	Hip Hop		Underground	       AM	            75	            2025	              0						    Yes
+2	Got Rich	        Yeat	        Hip Hop	      Rage             AM	            142	            2021	              0						    Yes
+																				
