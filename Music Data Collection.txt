@@ -4,3 +4,5 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 3      all wock         LUCKI           Hip Hop      AM            135				2026                  0																
 4      Nightcore        Ken Carson      Hip Hop      PM            155              2023                  0
 5      Unbreakable      Alicia Keys     RNB          PM             85              2005                  0
+6.  Wishing on a Star   Rose Royce      RNB          AM             98              1977                  0
+7.       Wakeup          Summrs         Hip Hop      PM            140              2022                  0
