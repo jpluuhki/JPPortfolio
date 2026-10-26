@@ -18,4 +18,9 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 17  Enter Sandman      Metallica     Heavy Metal     AM            123              1991                  0
 18  On & On            Erykah Bada      RNB          AM             80              1996                  0
 19  sweet sweet        Travis Scott     Hip Hop      PM            142              2016                  0
-20  Die Hard           Kendrick Lamar   Hip Hop      PM            101              2022                  2 (Blxst, Amanda Reifer)      
+20  Die Hard           Kendrick Lamar   Hip Hop      PM            101              2022                  2 (Blxst, Amanda Reifer)   
+21  Nobles             The Alchemist    Hip Hop      AM            183              2021                  2 ( Earl Sweatshirt, Navy Blue)  
+22  Gustavo            Westside Gunn    Hip Hop      AM            150              2016                  1 (Keisha Plum) 
+23  Niagara Cafe       Westside Gunn    Hip Hop      PM             71              2018                  0
+24  Don't Leave Me     Blackstreet      RNB          PM             82              1997                  0
+25 Meeting in my Bedroom Silk           RNB          PM            112              1999                  0      
