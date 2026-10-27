@@ -24,3 +24,5 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 23  Niagara Cafe       Westside Gunn    Hip Hop      PM             71              2018                  0
 24  Don't Leave Me     Blackstreet      RNB          PM             82              1997                  0
 25 Meeting in my Bedroom Silk           RNB          PM            112              1999                  0      
+26 SOLO STEPPIN CRETE BOY Lil Yachty    Hip Hop      PM             90              2023                  0
+27 Lucha Bros          Westside Gunn    Hip Hop      PM             78              2019                  0
