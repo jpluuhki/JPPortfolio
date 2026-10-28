@@ -16,7 +16,7 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 15  No Way             Young Thug      Hip Hop       PM            124              2016                  0
 16 More than Ever      LUCKI           Hip Hop       AM            152              2018                  0
 17  Enter Sandman      Metallica     Heavy Metal     AM            123              1991                  0
-18  On & On            Erykah Bada      RNB          AM             80              1996                  0
+18  On & On            Erykah Badu      RNB          AM             80              1996                  0
 19  sweet sweet        Travis Scott     Hip Hop      PM            142              2016                  0
 20  Die Hard           Kendrick Lamar   Hip Hop      PM            101              2022                  2 (Blxst, Amanda Reifer)   
 21  Nobles             The Alchemist    Hip Hop      AM            183              2021                  2 ( Earl Sweatshirt, Navy Blue)  
@@ -26,3 +26,6 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 25 Meeting in my Bedroom Silk           RNB          PM            112              1999                  0      
 26 SOLO STEPPIN CRETE BOY Lil Yachty    Hip Hop      PM             90              2023                  0
 27 Lucha Bros          Westside Gunn    Hip Hop      PM             78              2019                  0
+28 Cloud 9             Veeze Archive    Hip Hop      AM             81              2026                  0
+29 Celine Pour Homme   Westside Gunn    Hip Hop      AM             77              2021                  3 (Heem, Chase Fetti, Flee Lord)
+30 Psycho Truck        LUCKI            Hip Hop      PM            135              2026                  0
