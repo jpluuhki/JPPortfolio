@@ -29,3 +29,5 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 28 Cloud 9             Veeze Archive    Hip Hop      AM             81              2026                  0
 29 Celine Pour Homme   Westside Gunn    Hip Hop      AM             77              2021                  3 (Heem, Chase Fetti, Flee Lord)
 30 Psycho Truck        LUCKI            Hip Hop      PM            135              2026                  0
+31 Feds Did A Sweep    Future           Hip Hop      PM            118              2017                  0
+32 TURNINUP            Destroy Lonely   Hip Hop      PM            132              2022                  0
