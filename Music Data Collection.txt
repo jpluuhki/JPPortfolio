@@ -31,3 +31,7 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 30 Psycho Truck        LUCKI            Hip Hop      PM            135              2026                  0
 31 Feds Did A Sweep    Future           Hip Hop      PM            118              2017                  0
 32 TURNINUP            Destroy Lonely   Hip Hop      PM            132              2022                  0
+33 Almost Back         LUCKI            Hip Hop      AM            126              2019                  0
+34 Piru                Fostijs          Hip Hop      AM            142              2026                  0
+36 Stunna              Young Thug       Hip Hop      AM            110              2024                  0
+37 Tender Kisses       Tracie Spencer   RNB          PM            168              1991                  0
