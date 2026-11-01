@@ -33,8 +33,8 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 32 TURNINUP            Destroy Lonely   Hip Hop      PM            132              2022                  0
 33 Almost Back         LUCKI            Hip Hop      AM            126              2019                  0
 34 Piru                Fostijs          Hip Hop      AM            142              2026                  0
-36 Stunna              Young Thug       Hip Hop      AM            110              2024                  0
-37 Tender Kisses       Tracie Spencer   RNB          PM            168              1991                  0
-38 Me                  LUCKI            Hip Hop      PM             75              2016                  0
-39 Sanctuary (Opening) Utada            J-Pop        PM            109              2005                  0                               
-40 Nangs               Tame Impala      Pop          PM             84              2015                  0 
+35 Stunna              Young Thug       Hip Hop      AM            110              2024                  0
+36 Tender Kisses       Tracie Spencer   RNB          PM            168              1991                  0
+37 Me                  LUCKI            Hip Hop      PM             75              2016                  0
+38 Sanctuary (Opening) Utada            J-Pop        PM            109              2005                  0                               
+39 Nangs               Tame Impala      Pop          PM             84              2015                  0 
