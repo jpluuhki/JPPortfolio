@@ -38,3 +38,5 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 37 Me                  LUCKI            Hip Hop      PM             75              2016                  0
 38 Sanctuary (Opening) Utada            J-Pop        PM            109              2005                  0                               
 39 Nangs               Tame Impala      Pop          PM             84              2015                  0 
+40 Blame Game          Kanye West       Hip Hop      AM             80              2010                  1 (John Legend)
+41 9                   Dean Blunt       Pop          AM            113              2020                  1(Panda Bear)
