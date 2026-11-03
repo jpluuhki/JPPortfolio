@@ -40,3 +40,5 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 39 Nangs               Tame Impala      Pop          PM             84              2015                  0 
 40 Blame Game          Kanye West       Hip Hop      AM             80              2010                  1 (John Legend)
 41 9                   Dean Blunt       Pop          AM            113              2020                  1(Panda Bear)
+42 Wolves              Kanye West       Hip Hop      AM             78              2016                  0
+43 1995                Freddie Gibbs    Hip Hop      PM             76              2025                  1 (The Alchemist)
