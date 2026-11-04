@@ -45,29 +45,29 @@ void draw() {
      
         float x = musicSize*1.5;         // <-- x position of the data for this observation
         float y = musicSize+i*musicSize; // <-- y position of data for this row / day:
-        String Day = data[i][0]; 
+        String song = data[i][0]; 
         
         color fillColour = color(255, 255, 255); // <-- colour to fill the marks
         fill(32, 128);
-        text(Day, musicSize*1.5, y);// <-- add the name of the day at the start of each row
+        text(song, musicSize*1.5, y);// <-- add the name of the day at the start of each row
      
         // -- Loop through each column in this row of the data array in turn:
         for (int d=1; d<data[i].length; d++) {
             boolean weHaveData = true;  // <-- note whether each String is a valid data item - assume so at outset
             String MDATA = data[i][d];  // <-- store data value from 2D array in local variable for clarity
-            String MText = "  ";     // <-- text to show in the mouseOver feature
+          //  String MText = "  ";     // <-- text to show in the mouseOver feature
          
 
             // -- Condition to set colour and text depending on data value:
             if (MDATA.equals("AM")) {    // <-- use the .equals() method of a String to check its contents
                 fillColour = color(32, 200, 32, 128);
-                MText = "Green";
+              //  MText = "Green";
             } else if (MDATA.equals("PM")) {
                 fillColour = color(255, 160, 32);
-                MText = "Amber";
+               // MText = "Amber";
             } else if (MDATA.equals("Hip Hop")) {
                fillColour = color(240, 64, 64);
-               MText = "Red";
+              // MText = "Red";
             } else if (MDATA.equals("RNB")){
               fillColour = color(66,13,142);
             } else if(MDATA.equals("AM")) {
@@ -78,25 +78,27 @@ void draw() {
               fillColour=color(31,216,184);
             } else if (MDATA.equals("two")){
               fillColour=color(216,127,31);
+            } else if (MDATA.equals("three")){
+              fillColour=color(0,0,0);
             }
          
             // -- only draw a light on the canvas if we have a String that is "R", "G" or "A".
             if (weHaveData) {
-                x+=musicSize;                 // <-- move the x position along by lightSize
+               x+=musicSize;                 // <-- move the x position along by lightSize
          
                 noStroke();
                 fill(fillColour); // <-- use the colour determined in the conditions above
                 rect(x, y, 100, musicSize*0.5); // <-- draw a rectangle for the light that is a bit less big than lightSiz
          
                 // -- if the mouse is in the circle, add emphasis and text:
-                if (dist(mouseX, mouseY, x, y) < musicSize*0.4) {
-                    stroke(32, 128);
-                    circle(x, y, musicSize*0.9);
-                    fill(16, 200);
-                    text(MText, mouseX, mouseY-10);
+              //  if (dist(mouseX, mouseY, x, y) < musicSize*0.4) {
+                //    stroke(32, 128);
+                //    circle(x, y, musicSize*0.9);
+                 //   fill(16, 200);
+                  //  text(MText, mouseX, mouseY-10);
                    
-                } 
-            }
+               } 
+          //  }
         } // <-- End of Column loop
     } // <-- End of Row loop
      
