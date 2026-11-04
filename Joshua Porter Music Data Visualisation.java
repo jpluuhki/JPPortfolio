@@ -38,7 +38,7 @@ void setup () {
  }
 }
 void draw() {
-    background(250);
+    background(255);
  
     // -- Loop through each row in the data array in turn:
     for (int i=0; i<data.length; i++) {
@@ -46,6 +46,7 @@ void draw() {
         float x = musicSize*1.5;         // <-- x position of the data for this observation
         float y = musicSize+i*musicSize; // <-- y position of data for this row / day:
         String Day = data[i][0]; 
+        
         color fillColour = color(255, 255, 255); // <-- colour to fill the marks
         fill(32, 128);
         text(Day, musicSize*1.5, y);// <-- add the name of the day at the start of each row
@@ -54,7 +55,7 @@ void draw() {
         for (int d=1; d<data[i].length; d++) {
             boolean weHaveData = true;  // <-- note whether each String is a valid data item - assume so at outset
             String MDATA = data[i][d];  // <-- store data value from 2D array in local variable for clarity
-            String MText = "";     // <-- text to show in the mouseOver feature
+            String MText = "  ";     // <-- text to show in the mouseOver feature
          
 
             // -- Condition to set colour and text depending on data value:
@@ -71,6 +72,12 @@ void draw() {
               fillColour = color(66,13,142);
             } else if(MDATA.equals("AM")) {
               fillColour=color(82,61,26);
+            } else if (MDATA.equals("zero")){
+             fillColour=color(255,13,239);
+            } else if (MDATA.equals("one")){
+              fillColour=color(31,216,184);
+            } else if (MDATA.equals("two")){
+              fillColour=color(216,127,31);
             }
          
             // -- only draw a light on the canvas if we have a String that is "R", "G" or "A".
@@ -79,7 +86,7 @@ void draw() {
          
                 noStroke();
                 fill(fillColour); // <-- use the colour determined in the conditions above
-                rect(x, y, 100, musicSize*0.5); // <-- draw a circle for the light that is a bit less big than lightSize
+                rect(x, y, 100, musicSize*0.5); // <-- draw a rectangle for the light that is a bit less big than lightSiz
          
                 // -- if the mouse is in the circle, add emphasis and text:
                 if (dist(mouseX, mouseY, x, y) < musicSize*0.4) {
