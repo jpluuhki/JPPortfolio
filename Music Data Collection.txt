@@ -42,3 +42,5 @@ Num	       Song	        Artist	        Genre	   Time of Day	    BPM	        Rele
 41 9                   Dean Blunt       Pop          AM            113              2020                  1(Panda Bear)
 42 Wolves              Kanye West       Hip Hop      AM             78              2016                  0
 43 1995                Freddie Gibbs    Hip Hop      PM             76              2025                  1 (The Alchemist)
+44 With Them           Young Thug       Hip Hop      AM            132              2016                  0
+45 Bak on ëm           Yeat             Hip Hop      AM            128              2021                  0
