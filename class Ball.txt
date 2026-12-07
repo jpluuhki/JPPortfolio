@@ -1,0 +1,97 @@
+class Ball
+{
+  musicData song;
+  
+  float x, y;                   // Ball position.
+  float diameter;               // Ball diameter.
+  color colour;                 // Ball colour.
+  float dx,dy;
+ 
+  // Constructor - this is called whenever a new ball is created.
+ 
+  Ball(musicData song)
+  {
+    this.song = song;
+   println("Received: " + song);
+   println("Stored: " + this.song);
+    
+    if(this.song == null){
+      println("ERROR: Song is null!");
+    } else {
+      println("Release year:" + this.song.releaseYear);
+      diameter = map(this.song.releaseYear, 1977, 2026, 15, 60); // size of ball scales based on the release year of the song
+      x = random(diameter, width);
+      y = random(diameter, height);
+    }
+
+  if (this.song == null) {
+  println("ERROR: Ball received no song");
+ } else {
+  println("Genre received: " + this.song.genre);
+
+  if ("Hip Hop".equals(this.song.genre)) {
+    colour = color(131, 100, 255);
+  } else if ("RNB".equals(this.song.genre)){
+    colour=color(100,255,223);
+  } else if ("Pop".equals(this.song.genre)){
+    colour=color(255,100,100);
+  } else if ("J-Pop".equals(this.song.genre)){
+    colour=color(255,13,239);
+  } else if ("Jazz Rap".equals(this.song.genre)){
+    colour=color(85,67,15);
+  } else {
+    colour=color(255,0,0);
+  }
+ 
+  float speed = map(this.song.BPM, 60, 200, 1, 6);
+  
+  dx = random(-speed, speed);
+  dy = random(-speed, speed);
+  
+}
+  }
+  
+  void draw()
+  {
+    if (song == null){
+      //println("Missing song");
+      return;
+    }
+    
+  if(this.song == null){
+  println("ERROR: Invalid Time!");
+  } else {
+  if ("AM".equals(this.song.time)){
+    stroke(255,255,0);
+    strokeWeight(3);
+  } else {
+    stroke(0,150,255);
+    strokeWeight(3);
+    
+  }
+  }
+  
+    fill(colour);
+    circle(x, y, diameter);
+    
+    fill(0);
+    textSize(10);
+    textAlign(CENTER);
+    text(song.songNumber + ".", x, y);
+    text(song.genre, x, y+8);
+    textSize(8);
+    text(song.artistName,x, y-8);
+    //textAlign(CENTER);
+    
+  }
+  
+  void move(){
+     if (x <= diameter/2) dx = abs(dx);          // -- make dx positive so ball moves right.
+    if (y <= diameter/2) dy = abs(dy);         // -- make dy positive so ball moves down.
+    if (x >= width-diameter/2) dx = -abs(dx);  // -- make dx negative so ball moves left.
+    if (y >= height-diameter/2) dy = -abs(dy); // -- make dy negative so ball moves up.
+    
+    x=x+dx;
+    y=y+dy;
+  }
+}
